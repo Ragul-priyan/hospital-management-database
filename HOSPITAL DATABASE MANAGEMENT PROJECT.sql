@@ -5982,5 +5982,3 @@ JOIN Billing b ON a.admission_id = b.admission_id
 GROUP BY d.specialization
 HAVING AVG(b.total_amount) > (SELECT AVG(total_amount) FROM Billing)
 ORDER BY avg_bill DESC;
-
-

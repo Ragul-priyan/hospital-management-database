@@ -22,4 +22,4 @@ JOINs, GROUP BY, CTEs, Subqueries, Window functions (RANK, LAG), CASE WHEN, View
 2. Press `Ctrl + A`, then `Ctrl + Shift + Enter`.
 
 ## Author
-Ragul Priyan R
+Ragul Priyan R and Arsath Barvez M

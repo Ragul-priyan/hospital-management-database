@@ -1,4 +1,4 @@
-# Hospital Management Database Project (MySQL)
+# Hospital Management Database (MySQL)
 
 A hospital database built in MySQL with sample data and SQL analysis queries.
 

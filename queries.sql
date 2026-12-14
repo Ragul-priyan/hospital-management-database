@@ -61,13 +61,14 @@ SELECT substr(a.discharge_date,1,7) AS month, ROUND(SUM(bi.amount),0) AS revenue
 FROM admissions a JOIN bill_items bi ON bi.admission_id = a.admission_id
 GROUP BY month ORDER BY month DESC LIMIT 6;
 
--- 9. Room type utilisation
-SELECT r.room_type, COUNT(a.admission_id) AS stays, ROUND(AVG(a.days),1) AS avg_days,
-       ROUND(SUM(CASE WHEN bi.item_type='Room' THEN bi.amount ELSE 0 END),0) AS room_revenue
-FROM rooms r
-JOIN admissions a ON a.room_id = r.room_id
-JOIN bill_items bi ON bi.admission_id = a.admission_id
-GROUP BY r.room_type ORDER BY room_revenue DESC;
+-- 9. Room type utilisation (one Room line item per admission, so no row multiplication)
+SELECT r.room_type, COUNT(*) AS stays, ROUND(AVG(a.days),1) AS avg_days,
+       ROUND(SUM(bi.amount),0) AS room_revenue
+FROM admissions a
+JOIN rooms r ON r.room_id = a.room_id
+JOIN bill_items bi ON bi.admission_id = a.admission_id AND bi.item_type = 'Room'
+GROUP BY r.room_type
+ORDER BY room_revenue DESC;
 
 -- 10. Room charge check: billed room amount must equal rate x nights
 SELECT COUNT(*) AS room_charge_errors

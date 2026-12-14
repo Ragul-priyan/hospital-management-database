@@ -26,3 +26,8 @@ departments, doctors, rooms, patients, admissions, bill_items, payments
 8. Monthly revenue trend
 9. Room type utilisation
 10. Room charge check (rate x nights)
+
+## What the data shows
+- ICU accounts for the highest room revenue (620 stays, Rs 1.99 Cr), even though General rooms have similar stay counts.
+- Of Rs 4.59 Cr billed, Rs 3.61 Cr was collected: Rs 97.3 lakh (21%) is outstanding.
+- Paediatrics has the most admissions (433), but General Medicine earns the most (Rs 81.8 lakh).

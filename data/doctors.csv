@@ -1,0 +1,25 @@
+doctor_id,doctor_name,dept_id,consult_fee
+1,Dr. Priya Kumar,1,600
+2,Dr. Nisha M,1,500
+3,Dr. Priya R,1,700
+4,Dr. Divya Kumar,1,400
+5,Dr. Vignesh M,2,400
+6,Dr. Deepa M,2,700
+7,Dr. Nisha N,2,600
+8,Dr. Arun S,2,700
+9,Dr. Bala P,3,500
+10,Dr. Vignesh V,3,400
+11,Dr. Karthik B,3,400
+12,Dr. Anitha V,3,600
+13,Dr. Divya N,4,400
+14,Dr. Gopal R,4,600
+15,Dr. Sangeetha V,4,500
+16,Dr. Karthik Kumar,4,500
+17,Dr. Lakshmi R,5,500
+18,Dr. Priya B,5,600
+19,Dr. Manoj V,5,500
+20,Dr. Anitha V,5,500
+21,Dr. Ramesh R,6,500
+22,Dr. Deepa M,6,500
+23,Dr. Manoj B,6,600
+24,Dr. Deepa M,6,600
